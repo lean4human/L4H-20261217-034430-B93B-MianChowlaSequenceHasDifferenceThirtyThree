@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-034430-B93B-MianChowlaSequenceHasDifferenceThirtyThree",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f2ea5b12846f1bcad86089e5456fffc78826d9ad7b2039141b2edbb3163857bd",
+      "source": {
+        "revision": "dd1f2668795e2e727b29f65fce93ebd19fa87375",
+        "path": "README.md",
+        "sha256": "bb53d4e3e4ae5ebe2a7353337af20f923112b814ea1fa1e35234853510ab8e22",
+        "authors": [
+          "Thomas F. Bloom"
+        ],
+        "locator": "Problem 340, comment immediately below the main statement, the sentence identifying 33 as the smallest integer whose membership in the difference set is unknown.",
+        "prior_credit": "Erdős and Graham give the greedy construction and the general question about which differences occur. Thomas F. Bloom records the specific case of 33 as open in the index. The Formal Conjectures authors give the positive membership formalization. The first proposer of this variant is unverified."
+      },
+      "reading": {
+        "en": {
+          "statement": "Are there natural numbers $a,b$ that are terms of the Mian–Chowla sequence and satisfy $a+33=b$?",
+          "title": "Does 33 occur as a difference of two terms of the Mian–Chowla sequence?",
+          "value": "The target gives a precise yes-or-no question about one difference in the full greedy sequence. A proof exhibits existence, and a disproof rules out every pair of terms."
+        },
+        "zh": {
+          "statement": "是否存在自然数 $a,b$，两者都是 Mian–Chowla 序列的项，且满足 $a+33=b$？",
+          "title": "33 能否写成 Mian–Chowla 序列中两项之差？",
+          "value": "目标询问整个贪心序列中能否出现这一差值。证明需确立存在这样的一对项，否证需排除所有项对。"
+        }
+      }
+    }
+  }
 }
